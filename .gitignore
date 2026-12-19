@@ -1,0 +1,7 @@
+# local ignores - jyninvor6
+lazy-lock.json
+.DS_Store
+.env.*.local
+.direnv/
+.idea/
+coverage/
